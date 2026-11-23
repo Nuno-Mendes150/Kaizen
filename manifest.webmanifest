@@ -1,0 +1,10 @@
+{
+  "name": "Hunter Assistant",
+  "short_name": "Hunter",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Assistente pessoal com funções locais e suporte de voz no navegador.",
+  "icons": []
+}

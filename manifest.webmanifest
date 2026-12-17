@@ -1,10 +1,13 @@
+
 {
-  "name": "Hunter Assistant",
-  "short_name": "Hunter",
+  "name": "Kaizen — Assistente Pessoal",
+  "short_name": "Kaizen",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1220",
+  "orientation": "portrait",
+  "background_color": "#101827",
   "theme_color": "#101827",
-  "description": "Assistente pessoal com funções locais e suporte de voz no navegador.",
+  "description": "Kaizen: assistente pessoal inteligente, com funcionalidades online e offline.",
   "icons": []
 }

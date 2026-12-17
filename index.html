@@ -1,56 +1,99 @@
+
 <!doctype html>
 <html lang="pt">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101827">
-  <title>Hunter Assistant</title>
+  <meta name="description" content="Kaizen — o teu assistente pessoal.">
+  <title>Kaizen | Assistente Pessoal</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="app">
-    <header>
-      <div class="mark">H</div>
-      <div><h1>Hunter Assistant</h1><p id="connection">A verificar ligação…</p></div>
+
+    <header class="app-header">
+      <div class="mark">K</div>
+      <div class="brand">
+        <h1>Kaizen</h1>
+        <p id="connection">A verificar ligação…</p>
+      </div>
     </header>
 
-    <section class="panel">
+    <section class="panel welcome-panel">
+      <div class="section-label">ASSISTENTE PESSOAL</div>
+
       <div class="orb">🎙️</div>
+
       <h2 id="status">Pronto para ajudar</h2>
-      <p id="reply">Podes escrever um comando ou usar o microfone quando estiver disponível.</p>
+
+      <p id="reply">
+        Olá! Sou o Kaizen. Como posso ajudar-te hoje?
+      </p>
+
       <div class="actions">
-        <button id="mic">🎤 Falar</button>
-        <button id="stop" class="secondary">Parar voz</button>
+        <button id="mic" type="button">🎤 Falar</button>
+        <button id="stop" class="secondary" type="button">
+          Parar voz
+        </button>
       </div>
+
       <form id="commandForm">
-        <input id="command" autocomplete="off" placeholder="Escreve um comando…" aria-label="Comando">
+        <input
+          id="command"
+          autocomplete="off"
+          placeholder="Escreve um comando..."
+          aria-label="Comando"
+        >
         <button type="submit">Enviar</button>
       </form>
     </section>
 
     <section class="panel">
-      <h3>O que já consigo fazer</h3>
+      <div class="section-heading">
+        <div>
+          <div class="section-label">ACESSO RÁPIDO</div>
+          <h3>O que precisas?</h3>
+        </div>
+      </div>
+
       <div class="chips">
-        <button class="chip" data-cmd="Que horas são?">Horas</button>
-        <button class="chip" data-cmd="Que dia é hoje?">Data</button>
-        <button class="chip" data-cmd="Quanto é 125 vezes 8?">Cálculo</button>
-        <button class="chip" data-cmd="Qual é o estado da bateria?">Bateria</button>
-        <button class="chip" data-cmd="Ajuda">Ajuda</button>
+        <button class="chip" data-cmd="Que horas são?">🕒 Horas</button>
+        <button class="chip" data-cmd="Que dia é hoje?">📅 Data</button>
+        <button class="chip" data-cmd="Quanto é 125 vezes 8?">🧮 Cálculo</button>
+        <button class="chip" data-cmd="Qual é o estado da bateria?">🔋 Bateria</button>
+        <button class="chip" data-cmd="Ajuda">❔ Ajuda</button>
       </div>
     </section>
 
     <section class="panel">
-      <h3>Notas guardadas neste telefone</h3>
+      <div class="section-label">ORGANIZAÇÃO PESSOAL</div>
+      <h3>As minhas notas</h3>
+
       <form id="noteForm">
-        <input id="note" placeholder="Escreve uma nota…" aria-label="Nova nota">
+        <input
+          id="note"
+          placeholder="Escreve uma nova nota..."
+          aria-label="Nova nota"
+        >
         <button type="submit">Guardar</button>
       </form>
+
       <ul id="notes"></ul>
-      <button id="clearNotes" class="secondary small">Apagar todas as notas</button>
+
+      <button id="clearNotes" class="secondary small" type="button">
+        Apagar todas as notas
+      </button>
     </section>
-    <footer>Versão inicial • As notas ficam neste navegador.</footer>
+
+    <footer>
+      <p>KAIZEN · Assistente Pessoal</p>
+      <p>Desenvolvido para funcionar online e offline.</p>
+    </footer>
+
   </main>
+
   <script src="app.js"></script>
 </body>
 </html>
